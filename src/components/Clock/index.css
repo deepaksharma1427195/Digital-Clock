@@ -1,0 +1,25 @@
+.card{
+    height:200px;
+    width: 300px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.heading{
+    color: black;
+    font-size: 40px;
+    font-weight: 600px;
+    font-family: sans-serif;
+    margin-bottom: 16px;
+}
+
+.para{
+    color: grey;
+    font-size: 36px;
+    font-weight: 500px;
+    font-family: sans-serif;
+}
